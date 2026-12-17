@@ -1,0 +1,16 @@
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\bin\Debug\net8.0\StudentScore.exe
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\bin\Debug\net8.0\StudentScore.deps.json
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\bin\Debug\net8.0\StudentScore.runtimeconfig.json
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\bin\Debug\net8.0\StudentScore.runtimeconfig.dev.json
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\bin\Debug\net8.0\StudentScore.dll
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\bin\Debug\net8.0\StudentScore.pdb
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentScore.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentScore.AssemblyInfoInputs.cache
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentScore.AssemblyInfo.cs
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentScore.csproj.CoreCompileInputs.cache
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentScore.dll
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\refint\StudentScore.dll
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentScore.pdb
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentScore.genruntimeconfig.cache
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\ref\StudentScore.dll
+D:\CS34204\CS34204_Ch04_Workshop_Projects\CS34204_Chapter04_Workshop\03_Completed\obj\Debug\net8.0\StudentS.6C075980.Up2Date

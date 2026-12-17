@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "tmcNO2wTXrA=",
+  "success": true,
+  "projectFilePath": "D:\\CS34204\\CS34204_Ch04_Workshop_Projects\\CS34204_Chapter04_Workshop\\03_Completed\\StudentScore.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gmaxt\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\gmaxt\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\gmaxt\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\gmaxt\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.34\\microsoft.netcore.app.host.win-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
