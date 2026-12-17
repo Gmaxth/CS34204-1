@@ -7,16 +7,15 @@ namespace ParkingAssignment
     {
         static void Main(string[] args)
         {
-            CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("en-US");
-
+            CultureInfo.CurrentCulture =
+                CultureInfo.GetCultureInfo("en-US");
             const decimal MotorcycleRate = 10m;
             const decimal CarRate = 20m;
             const decimal MediumDiscount = 0.10m;
             const decimal HighDiscount = 0.20m;
-
             Console.WriteLine("Parking Assignment Starter");
-
             // TODO 1: สร้างเมนูและวนซ้ำ
+            string choiceInput = "";
             do
             {
                 Console.WriteLine("=== Parking Fee ===");
