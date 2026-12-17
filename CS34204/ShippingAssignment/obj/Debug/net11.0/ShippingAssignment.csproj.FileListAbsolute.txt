@@ -1,0 +1,16 @@
+D:\CS34204\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.exe
+D:\CS34204\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.deps.json
+D:\CS34204\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.runtimeconfig.json
+D:\CS34204\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.runtimeconfig.dev.json
+D:\CS34204\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.dll
+D:\CS34204\ShippingAssignment\bin\Debug\net11.0\ShippingAssignment.pdb
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.AssemblyInfoInputs.cache
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.AssemblyInfo.cs
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.csproj.CoreCompileInputs.cache
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.dll
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\refint\ShippingAssignment.dll
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.pdb
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ShippingAssignment.genruntimeconfig.cache
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\ref\ShippingAssignment.dll
+D:\CS34204\ShippingAssignment\obj\Debug\net11.0\Shipping.2504D987.Up2Date
