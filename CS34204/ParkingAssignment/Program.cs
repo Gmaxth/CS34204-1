@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Globalization;
 
 namespace ParkingAssignment
@@ -14,59 +14,51 @@ namespace ParkingAssignment
             const decimal MediumDiscount = 0.10m;
             const decimal HighDiscount = 0.20m;
 
-            int menuChoice = 0;
+            Console.WriteLine("Parking Assignment Starter");
 
-            // TODO 1: สร้างเมนูและวนซ้ำด้วย do...while
+            // TODO 1: สร้างเมนูและวนซ้ำ
             do
             {
                 Console.WriteLine("=== Parking Fee ===");
                 Console.WriteLine("1. Calculate parking fees");
                 Console.WriteLine("0. Exit");
                 Console.Write("Choice: ");
-                string? choiceInput = Console.ReadLine();
+                choiceInput = Console.ReadLine();
 
-                // TODO 2: ตรวจสอบตัวเลือกเมนู
-                bool isChoiceValid = int.TryParse(choiceInput, out menuChoice);
-                if (!isChoiceValid)
+                // TODO 2: ตรวจสอบตัวเลือกและจำนวนรถ
+                switch (choiceInput)
                 {
-                    menuChoice = -1; // ตั้งค่าที่ไม่ใช่ 0 เพื่อวนกลับไปแสดงเมนู
-                }
-
-                switch (menuChoice)
-                {
-                    case 1:
-                        // รีเซ็ตค่ารวมทุกรอบใหม่ ไม่สะสมจากรอบก่อนหน้า
+                    case "1":
                         int motorcycleCount = 0;
                         int carCount = 0;
                         decimal totalRevenue = 0m;
 
-                        // ตรวจสอบจำนวนรถ (1-20) ด้วย while
                         int vehicleCount = 0;
                         bool isVehicleCountValid = false;
-                        while (!isVehicleCountValid || vehicleCount < 1 || vehicleCount > 20)
+                        while (isVehicleCountValid == false || vehicleCount < 1 || vehicleCount > 20)
                         {
                             Console.Write("Vehicle count: ");
-                            string? countInput = Console.ReadLine();
+                            string countInput = Console.ReadLine();
                             isVehicleCountValid = int.TryParse(countInput, out vehicleCount);
 
-                            if (!isVehicleCountValid || vehicleCount < 1 || vehicleCount > 20)
+                            if (isVehicleCountValid == false || vehicleCount < 1 || vehicleCount > 20)
                             {
                                 Console.WriteLine("Invalid input.");
                             }
                         }
 
-                        // TODO 3: วนรับประเภทรถและชั่วโมงด้วย for
+                        // TODO 3: วนรับประเภทรถและชั่วโมง
                         for (int i = 1; i <= vehicleCount; i++)
                         {
                             int vehicleType = 0;
                             bool isTypeValid = false;
-                            while (!isTypeValid || (vehicleType != 1 && vehicleType != 2))
+                            while (isTypeValid == false || (vehicleType != 1 && vehicleType != 2))
                             {
                                 Console.Write($"Vehicle {i} type (1/2): ");
-                                string? typeInput = Console.ReadLine();
+                                string typeInput = Console.ReadLine();
                                 isTypeValid = int.TryParse(typeInput, out vehicleType);
 
-                                if (!isTypeValid || (vehicleType != 1 && vehicleType != 2))
+                                if (isTypeValid == false || (vehicleType != 1 && vehicleType != 2))
                                 {
                                     Console.WriteLine("Invalid input.");
                                 }
@@ -74,19 +66,19 @@ namespace ParkingAssignment
 
                             int hours = 0;
                             bool isHoursValid = false;
-                            while (!isHoursValid || hours < 1 || hours > 24)
+                            while (isHoursValid == false || hours < 1 || hours > 24)
                             {
                                 Console.Write("Hours: ");
-                                string? hoursInput = Console.ReadLine();
+                                string hoursInput = Console.ReadLine();
                                 isHoursValid = int.TryParse(hoursInput, out hours);
 
-                                if (!isHoursValid || hours < 1 || hours > 24)
+                                if (isHoursValid == false || hours < 1 || hours > 24)
                                 {
                                     Console.WriteLine("Invalid input.");
                                 }
                             }
 
-                            // TODO 4: เลือกอัตราด้วย switch และนับจำนวนรถแต่ละประเภท
+                            // TODO 4: เลือกอัตราและส่วนลด
                             decimal ratePerHour = 0m;
                             switch (vehicleType)
                             {
@@ -100,7 +92,6 @@ namespace ParkingAssignment
                                     break;
                             }
 
-                            // เลือกส่วนลดด้วย if...else if...else
                             decimal discountRate = 0m;
                             if (hours <= 4)
                             {
@@ -135,7 +126,7 @@ namespace ParkingAssignment
                         Console.WriteLine();
                         break;
 
-                    case 0:
+                    case "0":
                         Console.WriteLine("Goodbye.");
                         break;
 
@@ -144,7 +135,7 @@ namespace ParkingAssignment
                         Console.WriteLine();
                         break;
                 }
-            } while (menuChoice != 0);
+            } while (choiceInput != "0");
         }
     }
 }
