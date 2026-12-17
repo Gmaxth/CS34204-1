@@ -1,0 +1,16 @@
+D:\CS34204\ParkingAssignment\bin\Debug\net11.0\ParkingAssignment.exe
+D:\CS34204\ParkingAssignment\bin\Debug\net11.0\ParkingAssignment.deps.json
+D:\CS34204\ParkingAssignment\bin\Debug\net11.0\ParkingAssignment.runtimeconfig.json
+D:\CS34204\ParkingAssignment\bin\Debug\net11.0\ParkingAssignment.runtimeconfig.dev.json
+D:\CS34204\ParkingAssignment\bin\Debug\net11.0\ParkingAssignment.dll
+D:\CS34204\ParkingAssignment\bin\Debug\net11.0\ParkingAssignment.pdb
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingAssignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingAssignment.AssemblyInfoInputs.cache
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingAssignment.AssemblyInfo.cs
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingAssignment.csproj.CoreCompileInputs.cache
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingAssignment.dll
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\refint\ParkingAssignment.dll
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingAssignment.pdb
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingAssignment.genruntimeconfig.cache
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ref\ParkingAssignment.dll
+D:\CS34204\ParkingAssignment\obj\Debug\net11.0\ParkingA.12794C6E.Up2Date
