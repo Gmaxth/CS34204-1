@@ -1,0 +1,16 @@
+D:\CS34204\ElectricityAssignment\bin\Debug\net11.0\ElectricityAssignment.exe
+D:\CS34204\ElectricityAssignment\bin\Debug\net11.0\ElectricityAssignment.deps.json
+D:\CS34204\ElectricityAssignment\bin\Debug\net11.0\ElectricityAssignment.runtimeconfig.json
+D:\CS34204\ElectricityAssignment\bin\Debug\net11.0\ElectricityAssignment.runtimeconfig.dev.json
+D:\CS34204\ElectricityAssignment\bin\Debug\net11.0\ElectricityAssignment.dll
+D:\CS34204\ElectricityAssignment\bin\Debug\net11.0\ElectricityAssignment.pdb
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ElectricityAssignment.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ElectricityAssignment.AssemblyInfoInputs.cache
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ElectricityAssignment.AssemblyInfo.cs
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ElectricityAssignment.csproj.CoreCompileInputs.cache
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ElectricityAssignment.dll
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\refint\ElectricityAssignment.dll
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ElectricityAssignment.pdb
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ElectricityAssignment.genruntimeconfig.cache
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\ref\ElectricityAssignment.dll
+D:\CS34204\ElectricityAssignment\obj\Debug\net11.0\Electric.FF5DCB82.Up2Date
