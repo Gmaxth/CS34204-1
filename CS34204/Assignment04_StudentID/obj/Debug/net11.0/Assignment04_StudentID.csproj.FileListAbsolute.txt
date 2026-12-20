@@ -1,0 +1,17 @@
+C:\Users\gmaxt\Assignment04_StudentID\bin\Debug\net11.0\Assignment04_StudentID.exe
+C:\Users\gmaxt\Assignment04_StudentID\bin\Debug\net11.0\Assignment04_StudentID.deps.json
+C:\Users\gmaxt\Assignment04_StudentID\bin\Debug\net11.0\Assignment04_StudentID.runtimeconfig.json
+C:\Users\gmaxt\Assignment04_StudentID\bin\Debug\net11.0\Assignment04_StudentID.runtimeconfig.dev.json
+C:\Users\gmaxt\Assignment04_StudentID\bin\Debug\net11.0\Assignment04_StudentID.dll
+C:\Users\gmaxt\Assignment04_StudentID\bin\Debug\net11.0\Assignment04_StudentID.pdb
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.AssemblyInfoInputs.cache
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.AssemblyInfo.cs
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.csproj.CoreCompileInputs.cache
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.sourcelink.json
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.dll
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\refint\Assignment04_StudentID.dll
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.pdb
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignment04_StudentID.genruntimeconfig.cache
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\ref\Assignment04_StudentID.dll
+C:\Users\gmaxt\Assignment04_StudentID\obj\Debug\net11.0\Assignme.C6DA78BE.Up2Date
