@@ -1,0 +1,16 @@
+D:\CS34204\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.exe
+D:\CS34204\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.deps.json
+D:\CS34204\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.runtimeconfig.json
+D:\CS34204\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.runtimeconfig.dev.json
+D:\CS34204\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.dll
+D:\CS34204\StudentScoreReport\bin\Debug\net11.0\StudentScoreReport.pdb
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.GeneratedMSBuildEditorConfig.editorconfig
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.AssemblyInfoInputs.cache
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.AssemblyInfo.cs
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.csproj.CoreCompileInputs.cache
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.dll
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\refint\StudentScoreReport.dll
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.pdb
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentScoreReport.genruntimeconfig.cache
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\ref\StudentScoreReport.dll
+D:\CS34204\StudentScoreReport\obj\Debug\net11.0\StudentS.8FEAF25C.Up2Date
